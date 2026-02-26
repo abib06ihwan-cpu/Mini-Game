@@ -22,7 +22,7 @@ export default function Home() {
         </h1>
 
         <p className="text-gray-400 text-xl tracking-widest uppercase font-light">
-          Select Your Mission
+          Pilih Misi Anda
         </p>
 
         <div className="grid grid-cols-1 gap-8 max-w-4xl mx-auto px-4">
@@ -37,7 +37,7 @@ export default function Home() {
                   HAND SLICER
                 </h2>
                 <p className="text-gray-400">
-                  Use your hands to slice incoming orbs. Avoid the red killers!
+                 Gunakan tanganmu untuk menebas bola-bola yang datang. Hindari pembunuh berwarna merah!
                 </p>
               </div>
 
@@ -71,8 +71,7 @@ export default function Home() {
                   HAND RHYTHM
                 </h2>
                 <p className="text-gray-400">
-                  Beat detection rhythm game. Hit circles in sync with the
-                  music!
+                  Game ritme deteksi ketukan. Pukul lingkaran secara sinkron dengan musik!
                 </p>
               </div>
 
@@ -98,7 +97,7 @@ export default function Home() {
       </div>
 
       <div className="absolute bottom-8 text-gray-500 text-sm font-mono">
-        SYSTEM STATUS: ONLINE
+        DEVELOPER: ABIBIHWAN
       </div>
     </main>
   );
